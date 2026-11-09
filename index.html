@@ -1361,7 +1361,7 @@ async function loadPosterForCard(el, title, year) {
   img.className = 'poster-image';
   img.src = url;
   img.alt = `${title} poster`;
-  img.loading = 'lazy';
+  img.loading = 'eager';
   img.decoding = 'async';
 
   img.onload = () => {
